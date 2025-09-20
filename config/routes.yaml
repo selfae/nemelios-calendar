@@ -1,0 +1,9 @@
+home: 
+    path: /
+    controller: App\Controller\DefaultController::index
+
+# Additional routes can be defined below
+# For example:
+# about:
+#     path: /about
+#     controller: App\Controller\DefaultController::about
